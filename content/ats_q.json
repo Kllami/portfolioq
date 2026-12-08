@@ -1,114 +1,120 @@
 {
-  "label": "ATS · q",
+  "label": "ATS · Resume_q",
   "resume": {
     "href": "assets/resumes/ats_q.pdf",
     "label": "Download Resume (.pdf file)"
   },
   "typedItems": [
     "Sr. QA & Software Engineer",
+    "Test Automation Specialist",
+    "Tech Enthusiast",
     "Senior SDET",
-    "Test Automation Specialist"
+    "Problem Solver",
+    "QA Architect",
+    "Systems Engineer"
   ],
-  "heroSummary": "Automation-driven Senior QA Engineer / SDET with 8+ years building and scaling test automation across web, desktop, API, and hardware platforms. Fluent in English, remote-ready.",
+  "heroSummary": "Automation-driven, AI-augmented Senior QA Engineer / SDET with 8+ years building and scaling test automation across web, desktop, API, and hardware platforms. Fluent in English, remote-ready, with US time-zone overlap.",
   "aboutText": "Automation-driven, AI-augmented Senior QA Engineer / SDET with 8+ years building and scaling test automation across web, desktop, API, and hardware platforms. Built and maintained 2,000+ automated tests across multiple roles with Playwright, Cypress, and Selenium, using TypeScript, JavaScript, Java, C#, and Python. Designed regression suites that run on demand for internal builds in Jenkins, TeamCity, and Azure DevOps, and hardened them to reduce flaky tests and deliver faster, more reliable releases. Owns QA tech-stack architecture and tooling decisions, drives shift-left test strategy, API automation, and AI-assisted test design (Claude and Codex) as a strong cross-functional collaborator in Agile/Scrum teams, applying a Quality Engineering mindset and comfortable owning problems independently. Fluent in English, remote-ready, with US time-zone overlap.",
   "leadership": [
     {
       "icon": "bi-compass",
       "eyebrow": "Strategy",
-      "title": "Test Strategy & Shift-Left",
-      "text": "Owned test strategy across Agile and Waterfall SDLCs, and rolled out risk-based, shift-left and API-first testing with developers and Product Owners.",
+      "title": "Test Strategy &amp; Architecture",
+      "text": "Architected end-to-end test strategies across Agile and Waterfall SDLCs, aligning coverage with release risk and business priorities.",
       "chips": [
-        "Risk-Based",
-        "Shift-Left",
+        "Agile",
+        "Waterfall",
         "SDLC"
       ]
     },
     {
       "icon": "bi-gear-wide-connected",
       "eyebrow": "Automation",
-      "title": "Framework Architecture",
-      "text": "Designed a Java/TestNG/Selenium framework (POM, data-driven, parallel execution on Selenium Grid) powering smoke, sanity, regression and performance suites.",
+      "title": "Automation Framework Development",
+      "text": "Built and maintained scalable automation frameworks with Playwright, Cypress, and Selenium powering smoke, sanity, regression, and performance suites.",
       "chips": [
-        "Java",
-        "TestNG",
-        "Selenium Grid"
+        "Selenium",
+        "Playwright",
+        "Cypress"
       ]
     },
     {
       "icon": "bi-plug",
       "eyebrow": "Backend",
-      "title": "API Automation in Code",
-      "text": "Built REST API coverage across 35+ endpoints with REST Assured: authentication, tokens, session management and request/response verification.",
+      "title": "API &amp; Backend Validation",
+      "text": "Engineered REST API test coverage with REST Assured &mdash; authentication, authorization, session management, and contract validation against Swagger/OpenAPI.",
       "chips": [
         "REST Assured",
         "Postman",
-        "SoapUI"
+        "Swagger"
       ]
     },
     {
-      "icon": "bi-box",
-      "eyebrow": "Reliability",
-      "title": "CI/CD & Suite Reliability",
-      "text": "Tested AWS-hosted, containerized products through TeamCity pipelines, set up on-demand quality gates for internal builds, and scaled parallel Jenkins regression runs, cutting runtime by 25% and flaky failures by 30%.",
+      "icon": "bi-people",
+      "eyebrow": "Collaboration",
+      "title": "Cross-Functional Collaboration",
+      "text": "Partnered with developers, Product Owners, BAs, and clients to scope requirements and de-risk releases.",
       "chips": [
-        "Docker",
-        "AWS",
-        "Jenkins"
+        "Developers",
+        "Product Owners",
+        "QA Peers"
       ]
     },
     {
       "icon": "bi-cpu",
       "eyebrow": "AI Tooling",
       "title": "AI-Accelerated QA",
-      "text": "Used Codex and GitHub Copilot to speed up test-case generation, strategy design and framework development, cutting test design time by 30%.",
+      "text": "Leveraging AI tools to speed up test-case generation, automation development, and defect analysis.",
       "chips": [
         "Codex",
-        "GitHub Copilot",
-        "Claude"
+        "Claude",
+        "GitHub Copilot"
       ]
     },
     {
       "icon": "bi-mortarboard",
       "eyebrow": "Mentorship",
-      "title": "Mentorship & Enablement",
-      "text": "Mentored engineers across the organization on framework design, coding standards, test design and CI/CD integration.",
+      "title": "Mentorship &amp; Team Enablement",
+      "text": "Mentored incoming engineers on coding standards, framework design, and automation best practices, boosting team velocity.",
       "chips": [
         "Coaching",
         "Standards",
-        "Code Review"
+        "Best Practices"
       ]
     }
   ],
   "experience": [
     {
-      "role": "QA Engineer",
+      "role": "QA Automation Engineer",
       "period": "2023 &ndash; 2026",
       "company": "QAT Global",
       "bullets": [
         "Owned test strategy, execution, and QA tech-stack architecture across the full SDLC (Agile and Waterfall), evaluating and selecting tools (Selenium, Playwright, REST Assured, Postman) and documenting the rationale behind each decision",
-        "Proposed and rolled out risk-based, shift-left, and API-first testing strategies with developers and Product Owners, moving defect detection earlier in the cycle",
+        "Proposed and rolled out risk-based, shift-left, and API-first testing strategies including BDD with Cucumber/Gherkin, working with developers and Product Owners to move defect detection earlier in the cycle",
         "Built REST API validation coverage across 35+ endpoints in code with REST Assured — authentication/authorization testing (role-based access, token validation, session management) and request/response verification",
         "Hardened application reliability through systematic negative testing against edge cases and invalid inputs, uncovering 50+ defects before release",
-        "Tested products hosted on AWS and deployed in containers, running automated suites through TeamCity pipelines to validate functionality, APIs, and end-to-end workflows",
-        "Set up CI/CD quality gates in TeamCity and Azure DevOps pipelines with automated smoke tests for API, functional and UI testing checks that could be triggered on demand for internal builds",
-        "Led root-cause analysis with developers, Product Owners, BAs, and QA peers; worked directly with clients to scope requirements and expected behavior",
-        "Used AI tooling (Codex) to speed up test-case generation, strategy design, and framework development, reducing test-case design time by 30%"
+        "Set up CI/CD quality gates in TeamCity and Azure DevOps pipelines for products hosted on AWS and deployed via Docker and Kubernetes, with automated smoke, regression, and API checks triggered on demand",
+        "Leveraged AI tooling (Codex, GitHub Copilot) and self-healing locators to accelerate test-case generation and reduce maintenance overhead, cutting test design effort by 30%",
+        "Designed and executed performance, load, and stress tests for critical platform components using k6, JMeter, and Locust, with CloudWatch monitoring for SLO tracking",
+        "Validated multi-tenant data isolation and role-based access controls through token and session testing, permission boundary checks, audit log validation, and negative API tests",
+        "Designed and built a Playwright framework from scratch in JavaScript and TypeScript with reusable fixtures, environment-specific configs, resilient locators with auto-waiting, and cross-browser test execution across Chromium, Firefox, and WebKit"
       ],
-      "tools": "Selenium · Playwright · REST Assured · Postman · SoapUI · JMeter · Docker · Kubernetes · AWS · TeamCity · Jenkins · Gradle · Azure DevOps · Git · JIRA · SQL · React · Angular · Codex"
+      "tools": "Selenium · Playwright · REST Assured · Postman · SoapUI · JMeter · Docker · Kubernetes · AWS · TeamCity · Jenkins · Gradle · Azure DevOps · Git · JIRA · SQL · React · Angular · Codex · Cypress · k6 · Locust · Cucumber · Lighthouse · TypeScript · GitHub Copilot"
     },
     {
       "role": "Software Automation Engineer",
       "period": "2020 &ndash; 2023",
       "company": "Micro Focus (now OpenText)",
       "bullets": [
-        "Designed a Java/TestNG/Selenium framework (POM, data-driven, parallel execution on Selenium Grid) powering smoke, sanity, regression, and performance suites",
         "Added API test coverage in code with REST Assured alongside the UI suite, cutting reliance on manual checks",
         "Tested a containerized release of the application running on Docker, executing the automation suites against the containerized environment",
         "Built reusable test-data factories and SQL seeding scripts for Oracle and PostgreSQL, removing stale-data failures across environments",
-        "Scaled a regression suite with parallel execution in Jenkins, cutting runtime by 25% and flaky failures by 30%",
+        "Scaled a regression suite with parallel execution in Jenkins and Gradle, cutting runtime by 25% and flaky failures by 30%",
         "Complemented automation with manual testing and exploratory testing of enterprise web applications, triaging user-facing defects before release",
-        "Supported release readiness as an embedded member of the Scrum team",
-        "Mentored engineers across the organization on key QA automation areas — framework design, coding standards, test design, and CI/CD integration — lifting team velocity"
+        "Mentored engineers across the organization on key QA automation areas — framework design, coding standards, test design, and CI/CD integration — lifting team velocity",
+        "Executed cross-browser testing across Chrome, Firefox, Safari, and Edge using Selenium Grid",
+        "Conducted accessibility testing against WCAG 2.1 AA using manual checks",
+        "Designed a Cypress/TypeScript test framework (POM, data-driven, parallel execution) powering smoke, sanity, regression, and performance suites for web applications"
       ],
       "tools": "RHEL · Linux SUSE · Jenkins · Docker · Kubernetes · Java · Java EE · Selenium · Selenium Grid · REST Assured · Gradle · TestNG · Cypress · JavaScript · Oracle · PostgreSQL · HTML5 · CSS3 · Materialize · JIRA · Octane · Postman · Git · GitHub"
     },
@@ -117,13 +123,13 @@
       "period": "2019 &ndash; 2020",
       "company": "HPE",
       "bullets": [
-        "Automated QA validation for ProLiant Gen10 server hardware, software, and configuration layers, and validated 30+ server configurations",
+        "Automated QA validation for ProLiant Gen10 server hardware, software, and configuration layers using Perl and shell scripting, and validated 30+ server configurations",
         "Validated firmware/BIOS configurations on ProLiant Gen10 servers",
-        "Led automation innovation across QA teams, introducing tooling and practices that replaced manual server validation workflows",
-        "Gathered cross-team requirements to design scalable automation solutions",
-        "Identified automation opportunities and closed coverage gaps across manual QA workflows",
+        "Led automation innovation across QA teams by identifying coverage gaps, gathering cross-team requirements, and introducing tooling that replaced manual server validation workflows",
         "Delivered manual testing and exploratory testing coverage for web applications",
-        "Built functional, integration testing, and performance testing suites end-to-end"
+        "Built functional, integration, and performance testing suites end-to-end, including API contract validation against Swagger/OpenAPI specifications",
+        "Performed root-cause analysis on critical test failures, collaborating with firmware and software engineers to triage defects and validate fixes across release candidates",
+        "Designed a Java/TestNG/Selenium framework (POM, data-driven, parallel execution on Selenium Grid) powering smoke, sanity, regression, and performance suites"
       ],
       "tools": "RHEL · Linux SUSE · Unix · Jenkins · Java · Python · C++ · Selenium · Gradle · TestNG · Oracle · MySQL · Perl · Pandas · Jupyter · HTML5 · CSS3 · JavaScript · JIRA · TestLink · Scrum · Postman · Git · GitHub"
     },
@@ -133,20 +139,26 @@
       "company": "Intel",
       "bullets": [
         "Performed manual testing and exploratory testing of web applications, documenting and tracking defects through resolution in JIRA",
-        "Automated testing and administrative workflows through custom Python scripting",
-        "Wrote testable, efficient code for unit, integration, and functional test cases, including smoke, sanity, and regression coverage"
+        "Automated testing and administrative workflows using pytest and custom Python scripting",
+        "Wrote testable, efficient code for unit, integration, and functional test cases, including smoke, sanity, and regression coverage",
+        "Maintained and expanded regression test suites using Selenium and C#/.NET under the Page Object Model (POM), ensuring consistent coverage across release cycles",
+        "Collaborated with cross-functional teams to review requirements, define acceptance criteria, and align test coverage with business priorities",
+        "Participated in sprint ceremonies including planning, daily standups, and retrospectives, contributing test effort estimates and quality risk assessments",
+        "Validated database integrity by writing SQL queries against PostgreSQL and MySQL to verify data consistency across application layers"
       ],
-      "tools": "RHEL · Jenkins · Java · Python · Selenium · Gradle · TestNG · PostgreSQL · MySQL · HTML5 · CSS3 · JavaScript · JIRA · Scrum · Postman · Git · GitHub"
+      "tools": "RHEL · Jenkins · Java · Python · Selenium · Gradle · TestNG · PostgreSQL · MySQL · HTML5 · CSS3 · JavaScript · JIRA · Scrum · Postman · Git · GitHub · C# · .NET"
     },
     {
-      "role": "Technical Support Engineer",
+      "role": "CBK Technical Support Engineer",
       "period": "2017 &ndash; 2018",
       "company": "Tek-Experts",
       "bullets": [
         "Diagnosed and resolved complex customer issues within SLA-bound timelines",
         "Escalated unresolved issues through standard procedures, partnering with internal teams to drive resolution",
         "Delivered prompt, accurate feedback to customers throughout the resolution lifecycle",
-        "Documented technical workarounds, scaling institutional knowledge across the support org"
+        "Documented technical workarounds, scaling institutional knowledge across the support org",
+        "Monitored and triaged incoming support tickets, prioritizing by severity and business impact to meet SLA targets",
+        "Reproduced and documented customer-reported defects with detailed steps, logs, and environment details, reducing engineering investigation time"
       ],
       "tools": "RHEL · Windows Server · JIRA · Scrum · MS SQL Server"
     }
@@ -157,7 +169,6 @@
         "icon": "bi-code-slash",
         "title": "Languages &amp; Scripting",
         "tags": [
-          "C++",
           "C#",
           "Java (incl. Java EE)",
           "Python",
@@ -173,26 +184,22 @@
         "tags": [
           "Selenium (Python &amp; Java)",
           "TestNG",
-          "JUnit",
           "pytest",
           "REST Assured",
           "Playwright",
           "Cypress",
           "Cucumber (BDD/Gherkin)",
           "Postman",
-          "SoapUI",
-          "JMeter",
-          "Swagger/OpenAPI",
-          "Appium (academic exposure)"
+          "Swagger/OpenAPI"
         ]
       },
       {
-        "icon": "bi-diagram-3",
-        "title": "Frameworks &amp; Design Patterns",
+        "icon": "bi-speedometer2",
+        "title": "Performance &amp; Reliability",
         "tags": [
-          "Page Object Model (POM)",
-          "MVC",
-          "Singleton"
+          "k6",
+          "Locust",
+          "JMeter"
         ]
       },
       {
@@ -205,7 +212,9 @@
           "TeamCity",
           "Azure DevOps",
           "Docker",
-          "Kubernetes"
+          "Kubernetes",
+          "AWS",
+          "CloudWatch"
         ]
       },
       {
@@ -213,23 +222,30 @@
         "title": "Version Control",
         "tags": [
           "Git",
-          "Git Bash",
-          "GitHub",
-          "Azure Repos"
+          "GitHub"
         ]
       },
       {
         "icon": "bi-database",
         "title": "Databases",
         "tags": [
-          "MySQL",
           "Oracle",
           "PostgreSQL",
-          "Microsoft SQL Server"
+          "MySQL",
+          "MS SQL Server"
         ]
       }
     ],
     "right": [
+      {
+        "icon": "bi-diagram-3",
+        "title": "Frameworks &amp; Design Patterns",
+        "tags": [
+          "Page Object Model (POM)",
+          "Data-Driven",
+          "BDD/Gherkin"
+        ]
+      },
       {
         "icon": "bi-globe",
         "title": "Web Development",
@@ -237,8 +253,9 @@
           "HTML5",
           "CSS3",
           "JavaScript",
-          "Bootstrap",
-          "Materialize"
+          "Materialize",
+          "React",
+          "Angular"
         ]
       },
       {
@@ -254,8 +271,8 @@
         "icon": "bi-terminal",
         "title": "Operating Systems",
         "tags": [
-          "Linux SUSE",
           "Linux RHEL",
+          "Linux SUSE",
           "Windows Server",
           "Unix"
         ]
@@ -264,7 +281,7 @@
         "icon": "bi-kanban",
         "title": "Methodologies",
         "tags": [
-          "Agile (Scrum, Kanban)",
+          "Agile (Scrum/Kanban)",
           "Waterfall",
           "Shift-Left Testing",
           "Risk-Based Testing",
@@ -272,7 +289,9 @@
           "TDD",
           "Test Planning",
           "STLC",
-          "SDLC"
+          "SDLC",
+          "Chaos Engineering",
+          "SLO-Driven Quality"
         ]
       },
       {
@@ -282,21 +301,19 @@
           "JIRA",
           "Azure DevOps",
           "Micro Focus ALM/Octane",
-          "TestLink",
-          "Rally",
-          "Jama Connect"
+          "TestLink"
         ]
       }
     ],
     "wide": [
       {
         "icon": "bi-cpu",
-        "title": "AI-Assisted Testing",
+        "title": "AI Tooling",
         "tags": [
           "Codex",
+          "Claude",
           "GitHub Copilot",
-          "ChatGPT",
-          "Claude"
+          "Cursor"
         ]
       },
       {
